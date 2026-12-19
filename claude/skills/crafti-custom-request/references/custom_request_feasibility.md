@@ -75,7 +75,6 @@ Read here: section "Rules for every custom request step".
 - Joint and disconnection counts and status are internal diagnostics: keep them out of the user reply.
 - resultFacts.resultTruncated flag: the action ran but its result was too large to report in full → ask for a count or a narrower result. Never treat the truncated payload as data or infer its contents.
 - State what succeeded, saved panel name/location and read-only results; for completed one-off edits, name what changed. Report declined or failed actions honestly.
-- Artifact saved → keep other actions blocked by an unavailable answer or confirmation out of the user reply.
 - clarification_unresolved → tell the user what details to supply when retrying that action. The editor adds a general retry instruction after partial success.
 - action_timed_out (pre-execution timeout) → say it took too long, ask to try again, say this action applied no changes. execution_failed_before_run is a start failure. Neither means an unavailable feature.
 - Never quote an upstream failure message; use only these trusted reason codes.

@@ -1,13 +1,13 @@
 ---
 name: crafti-shared-phases
-description: Steps all Crafti tools share, such as asking you a question and finishing. Has the phases question, working and done, and the phases that several tools reach (write_design_artifact.*, answer_general_question.*, how_do_i_articles.*, resolve_part.*, visual_target.*, position_parts_verify.*, design_feasibility.*, select_texture.*). Use with any Crafti tool result whose phase is listed here.
+description: Steps all Crafti tools share, such as asking you a question and finishing. Has the phases question, working and done, and the phases that several tools reach (how_do_i_articles.*, resolve_part.*, visual_target.*, position_parts_verify.*, design_feasibility.*, select_texture.*). Use with any Crafti tool result whose phase is listed here.
 ---
 
 Crafti tools missing or not connected: stop and follow the top of the crafti-planner Skill first.
 
 # Crafti shared phases
 
-Run Crafti design actions, previews and calculations directly through the Crafti MCP tools. Pictured part → crafti_new_part (chat photo, no upload, referenceImageChoice false). New design or redesign → crafti_new_edit_design.
+Run Crafti design actions and previews directly through the Crafti MCP tools. Pictured part → crafti_new_part (chat photo, no upload, referenceImageChoice false). New design or redesign → crafti_new_edit_design.
 
 ## How a run goes
 
@@ -121,14 +121,12 @@ A phase x.y is in the Skill named after "x" (save_design.propose_name: crafti-sa
 - add_part_openscad_builder: the crafti-new-part Skill
 - add_part_parametric_builder: the crafti-new-part Skill
 - rotate_parts_verify: the crafti-rotate-parts Skill
-- answer_general_question: crafti-shared-phases/references/answer_general_question.md
 - design_feasibility: crafti-shared-phases/references/design_feasibility.md
 - how_do_i_articles: crafti-shared-phases/references/how_do_i_articles.md
 - position_parts_verify: crafti-shared-phases/references/position_parts_verify.md
 - resolve_part: crafti-shared-phases/references/resolve_part.md
 - select_texture: crafti-shared-phases/references/select_texture.md
 - visual_target: crafti-shared-phases/references/visual_target.md
-- write_design_artifact: crafti-shared-phases/references/write_design_artifact.md
 - swap_parts_plan: the crafti-swap-parts Skill
 
 ## When a flow can't make the change
