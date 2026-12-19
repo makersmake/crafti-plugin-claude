@@ -24,14 +24,14 @@ Read here: section "The two supported paths".
 - Respect the supplied execution policy: where it has no part-count cap, never decline because of a part count. Operation and byte budgets still apply.
 - Keep partIds equal to understood action.partIds; use the interpretation already committed by understand. intentUnclear=true → decline without reopening the scope question.
 - Ask only about a genuinely unresolved feasibility detail within the committed scope; question ID is action ID. A clarification cannot bypass a limit.
-REQUEST: data value inputs.requestText
-ACTIONS: data value steps.route.output.understood
-SCENE: data value steps.prepare.output
-EXECUTION POLICY: data value steps.limits.output
-ACTUAL CART: data value steps.cart.output
-SAVED TOOLBOX: data value steps.constants.output.savedToolbox
-FACADE TOOLBOX: data value steps.constants.output.facadeToolbox
-CATALOG HANDOFFS: data value steps.constants.output.catalog
+REQUEST: data value inputs requestText
+ACTIONS: data value steps route output understood
+SCENE: data value steps prepare output
+EXECUTION POLICY: data value steps limits output
+ACTUAL CART: data value steps cart output
+SAVED TOOLBOX: data value steps constants output savedToolbox
+FACADE TOOLBOX: data value steps constants output facadeToolbox
+CATALOG HANDOFFS: data value steps constants output catalog
 Read here: section "Script methods".
 Read here: section "Clarification cards".
 - Resolved clarification → apply it to the same action's feasibility decision without changing its partIds. Any design change still requires later trusted confirmation on its exact highlighted scope.
@@ -91,9 +91,9 @@ Read here: section "Rules for every custom request step".
 - Read-only cart: historical, excludes tax/shipping, uses quantity estimates; disclose missing prices and separate currencies.
 - Cart receipt with pricedParts prices only those parts, not the whole design: quote that receipt's total; say which parts it covers and which it leaves out. The separate CART read below is always the whole design; never quote it for such a request.
 - Request asks the cost of only some parts and no receipt has pricedParts → say the total shown is the whole design's and that it could not be limited to those parts.
-REQUEST: data value inputs.requestText
-RESULTS: data value steps.execute_actions.output.replyActions
-CART: data value steps.cart.output
+REQUEST: data value inputs requestText
+RESULTS: data value steps execute_actions output replyActions
+CART: data value steps cart output
 - prior_run_drawings decline → say this action did not remove any labels. Labels still visible and adding them was the latest edit → the person can use Undo.
 - Completed size-display hide → say the size display is hidden; omit undoNote for that view change.
 - Navigation receipt says popupBlocked:true and opened:false → explain that the tab was blocked; give the exact URL from that receipt as the fallback destination.

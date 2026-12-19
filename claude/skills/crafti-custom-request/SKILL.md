@@ -84,11 +84,11 @@ Write a design artifact (writeArtifact): Writes or revises a private Markdown do
 generatePartsList (read): Show the current design’s parts list. Ask whether to open the sidebar only or also download a print-ready PDF with existing groups, thumbnails, names, cut lengths and quantities. PDFs are generated on demand and are never stored.
 newPart (create): Adds the requested part from the catalog or makes a new one. When this call owns placement, it can position the new part relative to an existing object in the same run.
 Set Camera Design View (read): Moves the whole-design camera to a named view, adjusts framing, zoom or orbit, or frames exact existing part IDs from the current bearing. Runs without questions, consent, gates or downloads.
-REQUEST: data value inputs.requestText
-QUOTED ARTIFACT INDEX: data value inputs.artifactIndex
-SELECTED ARTIFACT ID: data value inputs.artifactId
-QUOTED CONTEXT DATA: data value inputs.context
-CURRENT SCENE DATA: data value steps.prepare.output
+REQUEST: data value inputs requestText
+QUOTED ARTIFACT INDEX: data value inputs artifactIndex
+SELECTED ARTIFACT ID: data value inputs artifactId
+QUOTED CONTEXT DATA: data value inputs context
+CURRENT SCENE DATA: data value steps prepare output
 Read here: section "Script methods".
 Read here: section "Clarification cards".
 - Material ambiguity resolved → commit the chosen action with its actual scope roles and exact existing partIds, intentUnclear=false. Otherwise leave intentUnclear=true so the user can retry with the missing details.
