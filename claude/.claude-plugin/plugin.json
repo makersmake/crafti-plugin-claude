@@ -1,0 +1,31 @@
+{
+  "name": "crafti-3d-design",
+  "displayName": "Crafti 3D Design",
+  "version": "1.0.27",
+  "description": "Design your plumbing, electrical, woodworking or any construction project using real parts.",
+  "author": {
+    "name": "Safa Ventures, LLC",
+    "url": "https://crafti.com"
+  },
+  "homepage": "https://crafti.com",
+  "repository": "https://github.com/makersmake/crafti-plugin",
+  "license": "MIT",
+  "keywords": [
+    "3D design",
+    "DIY",
+    "woodworking",
+    "plumbing",
+    "electrical",
+    "furniture",
+    "construction",
+    "parts list",
+    "cut list",
+    "CAD",
+    "maker",
+    "home improvement"
+  ],
+  "documentationUrl": "https://crafti.com/help/control-crafti-from-claude-chatgpt-gemini",
+  "supportUrl": "https://crafti.com/support",
+  "privacyPolicyUrl": "https://crafti.com/privacy-policy",
+  "termsOfServiceUrl": "https://crafti.com/terms-of-use"
+}
