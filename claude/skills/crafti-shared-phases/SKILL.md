@@ -101,7 +101,7 @@ The run ended.
 
 ## Where a phase is described
 
-In every guide, a data value named in words, such as steps capture output parts, is the key steps.capture.output.parts in the result's "data": read it there. When "data" has no such key, each word is a field inside the one before: data value design url is the field url of design. Picture names are in words too. A phase's section is the flow's own step text: its task, criteria and answer format. A line like Read here: section X stands for the whole text under the heading X, in the same Skill or file: read it there. A name in square brackets such as [Plan rows] is a block in the tool's "answer" field description; if that has none, go by the data value answerFormat schema.
+In every guide, a data value named in words, such as steps capture output parts, is the key steps.capture.output.parts in the result's "data": read it there. When "data" has no such key, each word is a field inside the one before: data value design url is the field url of design. Picture names are in words too. A name in a condition without "data value" is not sent; go by the value line the condition names. A phase's section is the flow's own step text: its task, criteria and answer format. A line like Read here: section X stands for the whole text under the heading X, in the same Skill or file: read it there. A name in square brackets such as [Plan rows] is a block in the tool's "answer" field description; if that has none, go by the data value answerFormat schema.
 
 A phase x.y is in the Skill named after "x" (save_design.propose_name: crafti-save-design), or, for these, in the place named:
 

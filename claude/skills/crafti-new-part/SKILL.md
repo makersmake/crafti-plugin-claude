@@ -205,7 +205,7 @@ Picture attached to this message or shared by the person in this chat is the ref
 - Do not describe the picture in name; mention in assumptions what you took from it.
 - Without a picture, work from the text alone.
 
-CONNECTION POINTS (only when the data value steps load_connection_library output needed is true; ends at the library below). Other parts attach to this part, so also return interfaces, one per opening.
+CONNECTION POINTS (only when steps load_connection_library output needed is true; ends at the library below). Other parts attach to this part, so also return interfaces, one per opening.
 - typeId, sizeId, opening, mouth and direction: [Part interfaces]. typeId and sizeId are copied from the library below; an "other" opening you model.
 - Code builds each socket's hub and bore and each peg at the library size: model only the body, reaching each mouth along its direction; no hubs, bores or pegs of your own.
 - A socket is cut about as deep as its diameter → leave at least that much body behind its mouth.

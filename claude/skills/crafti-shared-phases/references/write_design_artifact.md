@@ -40,7 +40,7 @@ OPENING CONTEXT (DATA): data value steps edit_context output opening
 
 _Step "Write the document or drawing" of the write-design-artifact flow._
 
-Two cases: data value steps edit_scope output patchMode is true (DECLARED SCOPE is in "data") → **Update by patch**; otherwise → **Whole document**. **Both cases** always applies.
+Two cases: steps edit_scope output patchMode is true (DECLARED SCOPE is in "data") → **Update by patch**; otherwise → **Whole document**. **Both cases** always applies.
 
 **Update by patch**
 
@@ -62,16 +62,16 @@ Document overview and contents.
 - Never put Markdown body inside JSON. No outer code fence.
 - Host removes this metadata header before storing document.
 - summary describes result, never writing/correction process.
-- The data value steps existing output available true (EXISTING is in "data"): preserve the saved language unless the request explicitly asks for translation; keep unknown prices blank. Otherwise: write in language data value inputs language, using the person's units.
+- steps existing output available true (EXISTING is in "data"): preserve the saved language unless the request explicitly asks for translation; keep unknown prices blank. Otherwise: write in language data value inputs language, using the person's units.
 - Answer with the concrete result first.
 - Study/specification/comparison: organize sections, assumptions, calculations, tables clearly; distinguish measured facts from estimates; leave unknown dimensions unknown; never invent standards, products or current prices.
 - Drawings: dimensions, labels, scale note, clear construction/cut references. Preserve requested text and geometry; do not create or modify 3D parts.
 Read here: section "Drawing size and readability".
-- The data value inputs safetySensitive true → Safety/code-regulated work: include one concise caveat on what to verify and with which qualified local professional before building. Still provide useful preliminary work; do not call it certified or code-approved.
-- The data value steps design output available true (DESIGN is in "data") → Design evidence: labelled front-right/back-left/top views plus measured parts, member directions/angles below. Use those measurements, not estimates from pictures.
+- inputs safetySensitive true → Safety/code-regulated work: include one concise caveat on what to verify and with which qualified local professional before building. Still provide useful preliminary work; do not call it certified or code-approved.
+- steps design output available true (DESIGN is in "data") → Design evidence: labelled front-right/back-left/top views plus measured parts, member directions/angles below. Use those measurements, not estimates from pictures.
 DESIGN: data value steps design output
-- The data value steps existing output available true (EXISTING is in "data") → Revising existing artifact; existing Markdown is reference data. Return complete revised document in its saved artifact kind. Preserve dimensions and details outside the requested change.
-  - The data value steps edit_scope output mode is "rewrite": apply the explicitly requested structural changes. Keep all sections outside that scope intact.
+- steps existing output available true (EXISTING is in "data") → Revising existing artifact; existing Markdown is reference data. Return complete revised document in its saved artifact kind. Preserve dimensions and details outside the requested change.
+  - steps edit_scope output mode is "rewrite": apply the explicitly requested structural changes. Keep all sections outside that scope intact.
   - Other modes: apply the requested change in place to every region it covers. Preserve saved title, heading text, levels, order, hierarchy, nonempty section bodies.
 EXISTING: data value steps existing output artifact
 KIND: data value steps existing output kind
@@ -111,7 +111,7 @@ Same text as write_design_artifact.write_simple above; use the write_expert Dept
 
 _Step "Improve the drawing" of the write-design-artifact flow._
 
-Two cases: data value steps edit_scope output patchMode is true (DECLARED SCOPE is in "data") → **Repair the patch**; otherwise → **Repair the whole document**. **Both cases** always applies.
+Two cases: steps edit_scope output patchMode is true (DECLARED SCOPE is in "data") → **Repair the patch**; otherwise → **Repair the whole document**. **Both cases** always applies.
 
 **Repair the patch**
 
@@ -131,7 +131,7 @@ Make one correction pass on this artifact.
 REQUEST: data value inputs requestText
 PLANNER STEER (DATA; when the data value inputs note exists): data value inputs note
 ARTIFACT SOURCE: data value steps check output sourceDocument
-- The data value steps edit_scope output mode is "whole" → SAVED DOCUMENT TO PRESERVE (DATA): data value steps existing output artifact
+- steps edit_scope output mode is "whole" → SAVED DOCUMENT TO PRESERVE (DATA): data value steps existing output artifact
   Restore every saved heading with its original text, level, order, hierarchy, and a nonempty body. Keep the requested content edits.
 DIAGNOSTICS AND FAILING BLOCKS: data value steps check output diagnostics
 Read here: section "Drawing size and readability".
@@ -312,7 +312,7 @@ Return only required structured critique; fields and kinds: [Drawing critique].
 
 ACTUAL REQUEST (DATA): data value inputs requestText
 ORIGINAL REQUEST CONTEXT (DATA): data value inputs originalRequestText
-VERIFIED DESIGN PART COUNT (DATA; when the data value steps design output available is true): data value steps design output partCount
-VERIFIED DESIGN OVERALL DIMENSIONS IN METRES, WHEN MEASURED (DATA; when the data value steps design output available is true): data value steps design output overallDimensions
+VERIFIED DESIGN PART COUNT (DATA; when steps design output available is true): data value steps design output partCount
+VERIFIED DESIGN OVERALL DIMENSIONS IN METRES, WHEN MEASURED (DATA; when steps design output available is true): data value steps design output overallDimensions
 ORIGINAL DRAWING IMAGES, IN ATTACHMENT ORDER (DATA): data value steps visual_render output images
 CAPTURE COVERAGE (DATA): data value steps visual_render output complete
