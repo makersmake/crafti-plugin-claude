@@ -41,7 +41,7 @@ connect-parts: operationRules.targets are the fixed part (stays) and moving part
 - Each description matches exactly one part in its scope → resolve at once WITHOUT asking: question with a single possible answer is never asked.
 
 DESCRIBED CUT TARGET
-make-cut: operationRules.target is the ONE existing part to modify.
+make-cut: operationRules dot target is the ONE existing part to modify.
 - partIds: one-ID list; never a whole assembly, never every part of type.
 - Described part absent → unresolved.
 - Two or more parts match about equally → one question (id partids), each candidate part highlighted on its own.
@@ -49,7 +49,7 @@ make-cut: operationRules.target is the ONE existing part to modify.
 - Never plan cut.
 
 DESCRIBED MOVE TARGET
-move-parts: operationRules.target is the existing parts to move by a settled distance from where they are now.
+move-parts: operationRules dot target is the existing parts to move by a settled distance from where they are now.
 - Described object is its whole connected group (component membership and images); described part of object is only that part; several described objects are all of them.
 - Return partIds.
 - Description matches nothing → unresolved.
@@ -58,7 +58,7 @@ move-parts: operationRules.target is the existing parts to move by a settled dis
 - Never ask about direction or distance.
 
 DESCRIBED TURN OR RESIZE TARGET
-rotate-parts with operationRules.target supplied, or set-dimensions-intent (targets.parts): the existing parts to turn or resize as the settled intent says.
+rotate-parts with operationRules dot target supplied, or set-dimensions-intent (the parts field of targets): the existing parts to turn or resize as the settled intent says.
 - set-dimensions-intent's targets.reference is object the sizes come from (its whole object, contents included) → referenceParts, sharing no part with parts.
 - Described object is its whole connected group (component membership and images); described part of object is only that part, even when joined to other parts; several described objects are all of them.
 - Return parts as exact IDs; keep every settled input, including referenceParts, unchanged.
@@ -69,7 +69,7 @@ rotate-parts with operationRules.target supplied, or set-dimensions-intent (targ
 - Never ask about turn or sizes unless intent is among fields you may fill.
 
 CLARIFY ONLY A MATERIAL UNRESOLVED CHOICE
-- The rules in crafti-shared-phases/references/clarifying.md apply: read them.
+- The rules in crafti-shared-phases/references/clarifying dot md apply: read them.
 - Current scoped evidence exists → vague wording is a reason to ask, not to stop: do not return unresolved for missing direction, amount or target choice without first calling askUser.
 - Return unresolved after unclear or canceled answer, or if host cannot present usable question.
 
@@ -85,7 +85,7 @@ Result:
 - Do not clarify color or texture taste when user delegated it.
 - World directions are fixed, never camera-relative.
 - Preserve original operation's meaning; do not switch to another flow.
-- Target selection questions: question.id is lowercase input field (parts, partids, movingparts, referenceparts or fixedparts). Every target option must list sceneTargetIds for its exact target set; resolved target must equal that clicked set.
+- Target selection questions: question dot id is lowercase input field (parts, partids, movingparts, referenceparts or fixedparts). Every target option must list sceneTargetIds for its exact target set; resolved target must equal that clicked set.
 - Direction/amount/finish questions: a different question ID (they do not change target membership).
 
 POSITION TARGET CHOICES
