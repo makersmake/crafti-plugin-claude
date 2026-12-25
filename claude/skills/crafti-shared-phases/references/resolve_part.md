@@ -69,7 +69,7 @@ rotate-parts with operationRules target supplied, or set-dimensions-intent (targ
 - Never ask about turn or sizes unless intent is among fields you may fill.
 
 CLARIFY ONLY A MATERIAL UNRESOLVED CHOICE
-- The rules in crafti-shared-phases/references/clarifying dot md apply: read them.
+- The rules in crafti-shared-phases/references/clarifying.md apply: read them.
 - Current scoped evidence exists → vague wording is a reason to ask, not to stop: do not return unresolved for missing direction, amount or target choice without first calling askUser.
 - Return unresolved after unclear or canceled answer, or if host cannot present usable question.
 

@@ -45,7 +45,7 @@ CLARIFICATION AVAILABLE: data value inputs allowClarification
 QUESTION SCOPE: data value inputs questionScope (referenceTurn: the only question you may ask is the REFERENCE TURN question; ask nothing else).
 EARLIER SETTLED ANSWERS: data value inputs settledClarifications
 
-- The rules in crafti-shared-phases/references/clarifying dot md apply: read them.
+- The rules in crafti-shared-phases/references/clarifying.md apply: read them.
 - resolvedIntent: original intent when no question was answered; otherwise that intent restated with only user-resolved ambiguity settled, every other constraint preserved.
 - Missing evidence is not a user-choice ambiguity.
 

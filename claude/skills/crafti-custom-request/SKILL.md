@@ -22,7 +22,7 @@ Choose sidebar or PDF: Crafti shows this prepared question itself (phase "questi
 
 # custom_request
 
-The sections custom_request.feasibility, custom_request.confirm_app and custom_request.reply are in references/custom_request_feasibility dot md. The custom_request_action sections, with the guides for labels and adjustable designs, are in references/custom_request_action dot md.
+The sections custom_request.feasibility, custom_request.confirm_app and custom_request.reply are in references/custom_request_feasibility.md. The custom_request_action sections, with the guides for labels and adjustable designs, are in references/custom_request_action.md.
 
 A name in square brackets is a block of formats in the "answer" field description of the tool you are using: read it there.
 

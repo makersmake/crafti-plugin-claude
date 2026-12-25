@@ -20,7 +20,7 @@ Uploading your own 3D part (GLB, OBJ, ZIP, STL, or STEP) needs Crafti Pro. Never
 
 ## new_part.choose_inputs
 
-- For a requested location in a saved design, keep request.placement null. When the data value placementInput names positionAfterCreation and the tool accepts the position_parts_verify review phase, include positionAfterCreation alongside "request" in the same answer. Never combine it with connectTo or a second placement. Report any unverified placement or required turn. If either capability is missing, omit it; after confirmed creation and save, offer to place the part with crafti_position_parts, wait for yes, then move only the new part relative to the original. Never add the part again.
+- For a requested location in a saved design, keep request.placement null. When the data value placementInput names positionAfterCreation and the tool accepts the phase position_parts_verify dot review, include positionAfterCreation alongside "request" in the same answer. Never combine it with connectTo or a second placement. Report any unverified placement or required turn. If either capability is missing, omit it; after confirmed creation and save, offer to place the part with crafti_position_parts, wait for yes, then move only the new part relative to the original. Never add the part again.
 - Leave catalogChoice and connectorImportChoice on for a person-driven run.
 - connectTo: never guess the connector; its number comes from connector pictures. Never use it to put something near, beside or on top of an object.
 - referenceImage only for a picture of the part itself. For a picture shared in this chat, see "The person's own photo".

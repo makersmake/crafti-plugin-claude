@@ -38,7 +38,7 @@ Creates a new component, or a revised copy of one existing component, always fro
 
 Read the section "new-edit-design: phase guides" before the first phase: the rules for every phase, and how to read the person's answer to a draft. Then read the section for the phase the result names. Where one phase name covers several sections, the result's "data" tells them apart:
 
-Of the sections listed here, those whose names start with new_edit_design are in references/build dot md and those that start with create_reference_design are in references/reference_design dot md.
+Of the sections listed here, those whose names start with new_edit_design are in references/build.md and those that start with create_reference_design are in references/reference_design.md.
 
 Phase in the result → Section, when:
 
@@ -55,7 +55,7 @@ Phase in the result → Section, when:
 - create_reference_design_finished_round.finished_revision → create_reference_design_finished_round.revise_polish: revise the finished design (when: "data" has the data value steps assess_polish output reviewResult)
 - create_reference_design_finished_round.finished_revision → create_reference_design_finished_round.revise_revision: apply the final requested change (when: "data" has the data value steps assess_revision output reviewResult)
 - create_reference_design_finished_round.finished_revision → create_reference_design_finished_round.repair_revision: repair measured issues in the revised design (when: "data" has the data value steps settle_revision output consistencyFindings)
-- design_feasibility.screen → design_feasibility.screen in crafti-shared-phases/references/design_feasibility dot md (when: always)
+- design_feasibility.screen → design_feasibility.screen in crafti-shared-phases/references/design_feasibility.md (when: always)
 - save_design.propose_name → crafti-save-design (when: always)
 
 A long value can be split over pages: check every page's "data" keys first.

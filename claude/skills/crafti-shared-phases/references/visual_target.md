@@ -32,7 +32,7 @@ RULES
 Return exactly: {status, targetComponents, referenceComponent, suggestedColor, suggestedTextureDescription, asked, confidence, reason}. referenceComponent is anchorPartId of the object the words compare against, or null.
 
 Clarifying:
-- The rules in crafti-shared-phases/references/clarifying dot md apply: read them.
+- The rules in crafti-shared-phases/references/clarifying.md apply: read them.
 - Candidates exist but no intended set was established → unresolved with no targets. no_match means nothing matches.
 - The visible question colors are identification aids, never suggestedColor.
 

@@ -15,7 +15,7 @@ What it covers and the fields of its first step: the tool's own description and 
 - Cut after the part exists and is placed and turned, when the request refers to its final orientation.
 - A trim to length is a size change: setDimensions or geometricEdit. Never pass faces, coordinates, sizes, depths or angles you computed.
 
-**Answer ahead (optional).** This phase's call may also carry the answer of phase cut_plan.keep: add "ahead" as {"cut_plan.keep": <that phase's answer>} (its answer: [Keep answer]). That phase reads the data value inputs intent and the data value steps read output partLine, which Crafti fills from the inputs you choose here and the design shown. When to send it: crafti-shared-phases/references/clarifying dot md, **Answer ahead**.
+**Answer ahead (optional).** This phase's call may also carry the answer of phase cut_plan.keep: add "ahead" as {"cut_plan.keep": <that phase's answer>} (its answer: [Keep answer]). That phase reads the data value inputs intent and the data value steps read output partLine, which Crafti fills from the inputs you choose here and the design shown. When to send it: crafti-shared-phases/references/clarifying.md, **Answer ahead**.
 
 ## make_cut.pipe_spec
 

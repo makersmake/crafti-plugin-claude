@@ -101,7 +101,7 @@ Criteria and answer:
 
 CLARIFICATION AVAILABLE: data value inputs allowClarification
 EARLIER SETTLED ANSWERS: data value inputs settledClarifications
-- The rules in crafti-shared-phases/references/clarifying dot md apply: read them.
+- The rules in crafti-shared-phases/references/clarifying.md apply: read them.
 
 QUESTIONS: data value inputs askQuestions
 Only when QUESTIONS is false (questions off: person will not see any question), this rule overrides clarification rules above, including "a genuine choice between supported facing directions may be clarified" and "otherwise return unresolved".

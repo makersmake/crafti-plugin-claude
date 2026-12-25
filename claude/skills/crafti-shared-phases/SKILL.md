@@ -111,7 +111,7 @@ The run ended.
 
 In every guide, a data value named in words, such as steps capture output parts, is the key in the result's "data" spelled as those words joined by dots: read it there. When "data" has no such key, each word is a field inside the one before: data value design url is the field url of design. Picture names are in words too. A name in a condition without "data value" is not sent; go by the value line the condition names. A phase's section is the flow's own step text: its task, criteria and answer format. A line like Read here: section X stands for the whole text under the heading X, in the same Skill or file: read it there. A name in square brackets such as [Plan rows] is a block in the tool's "answer" field description; if that has none, go by the data value answerFormat schema.
 
-Match the entire phase value to its section heading. In a heading, phase reference, field, code name or filename written with “dot”, read “dot” as one period. Keep every underscore and match both sides exactly. Use the original value from the tool wherever an answer requires a phase key.
+Match the entire phase value to its section heading. In a heading or phase reference written with “dot”, read “dot” as one period. Keep every underscore and match both sides exactly. Use the original value from the tool wherever an answer requires a phase key.
 
 A phase x.y is in the Skill named after "x" (save_design.propose_name: crafti-save-design), or, for these, in the place named:
 
@@ -131,12 +131,12 @@ A phase x.y is in the Skill named after "x" (save_design.propose_name: crafti-sa
 - add_part_openscad_builder: the crafti-new-part Skill
 - add_part_parametric_builder: the crafti-new-part Skill
 - rotate_parts_verify: the crafti-rotate-parts Skill
-- design_feasibility: crafti-shared-phases/references/design_feasibility dot md
-- how_do_i_articles: crafti-shared-phases/references/how_do_i_articles dot md
-- position_parts_verify: crafti-shared-phases/references/position_parts_verify dot md
-- resolve_part: crafti-shared-phases/references/resolve_part dot md
-- select_texture: crafti-shared-phases/references/select_texture dot md
-- visual_target: crafti-shared-phases/references/visual_target dot md
+- design_feasibility: crafti-shared-phases/references/design_feasibility.md
+- how_do_i_articles: crafti-shared-phases/references/how_do_i_articles.md
+- position_parts_verify: crafti-shared-phases/references/position_parts_verify.md
+- resolve_part: crafti-shared-phases/references/resolve_part.md
+- select_texture: crafti-shared-phases/references/select_texture.md
+- visual_target: crafti-shared-phases/references/visual_target.md
 - swap_parts_plan: the crafti-swap-parts Skill
 
 ## When a flow can't make the change
