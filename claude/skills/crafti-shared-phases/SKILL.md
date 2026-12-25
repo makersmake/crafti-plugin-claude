@@ -23,9 +23,9 @@ For a new whole design, use crafti_draft_design when listed. The preceding craft
 
 ## New whole design draft
 
-- Use crafti_draft_design with the original request and any chat pictures. For crafti.draft_rows follow the inline answer format. Read all pages and show each preview before asking for approval.
+- Use crafti_draft_design with the original request and any chat pictures. For the draft rows step, follow only its inline answer format. Read all pages and show each preview before asking for approval.
 - Use crafti_draft_design through preview and pre-approval changes, and crafti_prepare_design for the person's Keep or Discard decision and new finishing decisions. After Keep, continue the same run using the returned data value continuationTool. These handoffs are part of the same run.
-- A phase "done" with status "draft_ready" and a review is ready to save. Preview approval alone does not authorize publication. Ask separately for permission if review.publishParts is positive. Use crafti_save_prepared_design (the returned continuationTool) with the exact review fields and consentToPublish true only with that permission, or false for zero. Share the saved design only after receiving the saved receipt.
+- A phase "done" with status "draft_ready" and a review is ready to save. Preview approval alone does not authorize publication. Ask separately for permission if the review's publishParts count is positive. Use crafti_save_prepared_design (the returned continuationTool) with the exact review fields and consentToPublish true only with that permission, or false for zero. Share the saved design only after receiving the saved receipt.
 
 ## Rules for every tool
 
